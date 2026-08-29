@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Employee</title>
+    <link rel="stylesheet" href="4style.css">
+</head>
+<body>
+    <div class="employee-modal">
+  <div class="employee-panel">
+    <div class="panel-header">
+      <h2>Add Employee</h2>
+      <span class="close-btn">&times;</span>
+    </div>
+    <div class="progress-wrapper">
+      <div class="progress-step active">✓</div>
+      <div class="progress-line active"></div>
+      <div class="progress-step active">2</div>
+      <div class="progress-line"></div>
+      <div class="progress-step">3</div>
+      <div class="progress-line"></div>
+      <div class="progress-step">4</div>
+      <div class="progress-line"></div>
+      <div class="progress-step">5</div>
+    </div>
+    <h3 class="section-heading">Job Information</h3>
+    <form class="employee-form">
+      <div class="form-grid">
+        <div class="input-group">
+          <label>Employee Designation</label>
+          <select>
+            <option>Select department</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Designation</label>
+          <select>
+            <option>Select designation</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Reporting To</label>
+          <select>
+            <option>Select manager</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Join Date</label>
+          <input type="date">
+        </div>
+      </div>
+
+      <div class="input-group full-width">
+        <label>Employment Type</label>
+        <input type="text" placeholder="Full time / Part time / contract">
+      </div>
+
+      <div class="form-actions">
+        <button type="button" class="btn-light" onclick="window.location.href='3index.html'">Previous</button>
+        <button type="button" class="btn-primary" onclick="window.location.href='5index.html'">Next Step</button>
+      </div>
+
+    </form>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employees View Page</title>
+  <link rel="stylesheet" href="8style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2><img src="Icons/Preesoft logo.png" alt="Preesoft Logo">Preesoft</h2>
+    <img src="Icons/Asset 5.png" alt="Asset">
+    <p>HRM Dashboard</p>
+    <ul>
+      <li class="dashboard"><button onclick="window.location.href='index.html'"><object data="new icons/dashboard 2.svg" type="image/svg+xml" width="24" height="24" title="Dashboard"></object>Dashboard</button></li>
+            <li><button onclick="window.location.href='2index.html'"><object data="new icons/employees.svg" type="image/svg+xml" width="24" height="24" title="Employees"></object>Employees Management</button></li>
+            <li><button><object data="new icons/permissions.svg" type="image/svg+xml" width="24" height="24" title="Permissions"></object>Role and Permissions</button></li>
+            <li><button><object data="new icons/oversight.svg" type="image/svg+xml" width="24" height="24" title="HRM Oversight"></object>HRM Oversight</button></li>
+            <li><button><object data="new icons/Approvals.svg" type="image/svg+xml" width="24" height="24" title="Approvals"></object>Approvals Center</button></li>
+            <li><button><object data="new icons/attendence.svg" type="image/svg+xml" width="24" height="24" title="Attendance"></object>Attendance and Time</button></li>
+            <li><button><object data="new icons/leave.svg" type="image/svg+xml" width="24" height="24" title="Leave"></object>Leave Management</button></li>
+            <li><button><object data="new icons/payroll.svg" type="image/svg+xml" width="24" height="24" title="Payroll"></object>Payroll and Compensation</button></li>
+            <li><button><object data="new icons/recruitment.svg" type="image/svg+xml" width="24" height="24" title="Recruitment"></object>Recruitment</button></li>
+            <li><button><object data="new icons/announcment.svg" type="image/svg+xml" width="24" height="24" title="Announcements"></object>Announcements</button></li>
+            <li><button><object data="new icons/reports.svg" type="image/svg+xml" width="24" height="24" title="Reports"></object>Reports and Analytics</button></li>
+            <li><button><object data="new icons/audit logs.svg" type="image/svg+xml" width="24" height="24" title="Audit"></object>Audit Logs and Security</button></li>
+            <li><button><object data="new icons/Settings.svg" type="image/svg+xml" width="24" height="24" title="Settings"></object>System Settings</button></li>
+    </ul>
+  </aside>
+  <main class="main-content">
+    <header class="header">
+      <h1>Dashboard</h1>
+      <div class="header-right">
+        <button class="header-btn"><object data="new icons/search.svg" type="image/svg+xml" width="40" height="40" title="Search"></object></button>
+        <button class="header-btn"><object data="new icons/stack 2.svg" type="image/svg+xml" width="40" height="40" title="Notifications"></object></button>
+        <button class="header-btn"><object data="new icons/stack.svg" type="image/svg+xml" width="40" height="40" title="Profile"></object></button>
+      </div>
+    </header>
+
+    <section class="page-intro">
+      <h1>Employee Profile</h1>
+      <p>Personal information and employee details.</p>
+    </section>
+
+    <section class="profile-card">
+      <div class="profile-header">
+        <h3>Personal Information</h3>
+        <button class="edit-btn"><object data="new icons/pen 2.svg" type="image/svg+xml" width="20" height="20" title="Edit"></object></button>
+      </div>
+      <div class="profile-details">
+        <div class="left">
+          <object data="new icons/Frame 1618869430.svg" type="image/svg+xml" width="70" height="70"></object>
+          <div class="info">
+            <h2>Fakhar Abbas</h2>
+            <p class="role">Senior UI/UX Designer</p>
+            <p><strong>Employee ID:</strong> 0001</p>
+            <p><strong>Date Of Join:</strong> 05-01-2025</p>
+            <p><strong>Gender:</strong> Male</p>
+          </div>
+        </div>
+        <div class="right">
+          <p><strong>Phone:</strong> 0318-8972345</p>
+          <p><strong>Email:</strong> fakharabbas@preesoft.com</p>
+          <p><strong>Birthday:</strong> Feb 07-1997</p>
+          <p><strong>Address:</strong> Package Mall, Main Walton Rd, Lahore.</p>
+          <p><strong>LinkedIn:</strong> https://www.linkedin.com/in/fakhar-abbas</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-grid">
+      <div class="card">
+        <h3>Emergency Contact</h3>
+        <div class="grid">
+          <div>
+            <label>Name</label>
+            <p>Abbas</p>
+          </div>
+          <div>
+            <label>Relationship</label>
+            <p>Father</p>
+          </div>
+          <div>
+            <label>Phone Number</label>
+            <p>03112815105</p>
+          </div>
+          <div>
+            <label>Email</label>
+            <p>father@example.com</p>
+          </div>
+        </div>
+        <hr>
+        <h3>Bank Account</h3>
+        <div class="grid">
+          <div>
+            <label>Account Holder Name</label>
+            <p>Fakhar Abbas</p>
+          </div>
+          <div>
+            <label>Account Number</label>
+            <p>123456789xxx</p>
+          </div>
+          <div>
+            <label>Bank Name</label>
+            <p>Meezan Bank</p>
+          </div>
+          <div>
+            <label>Branch Name</label>
+            <p>XYZ Branch</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Education Qualification</h3>
+        <div class="timeline">
+          <div class="item">
+            <span class="dot"></span>
+            <div>
+              <small>International College of Arts and Science (UG)</small>
+              <p>MSc in Computer Science (2000 - 2003)</p>
+            </div>
+          </div>
+          <div class="item">
+            <span class="dot"></span>
+            <div>
+              <small>International College of Arts and Science (UG)</small>
+              <p>MSc in Computer Science (2000 - 2003)</p>
+            </div>
+          </div>
+        </div>
+        <hr>
+        <h3>Experience Details</h3>
+        <div class="timeline">
+          <div class="item">
+            <span class="dot"></span>
+            <div class="flex-between">
+              <div>
+                <small>Envato Inc, Melbourne</small>
+                <p>Head of Review Team</p>
+              </div>
+              <span class="year">2020 - Present</span>
+            </div>
+          </div>
+          <div class="item">
+            <span class="dot"></span>
+            <div class="flex-between">
+              <div>
+                <small>CodeCanyon Sydney</small>
+                <p>Software Developer</p>
+              </div>
+              <span class="year">2016 - 2018</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

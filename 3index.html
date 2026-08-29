@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Employee</title>
+    <link rel="stylesheet" href="3style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card-header">
+            <h2>Add Employee</h2>
+            <span class="close-btn" onclick="window.location.href='index.html'">&times;</span>
+        </div>
+    <div class="card">
+        <div class="steps">
+            <div class="step active">1</div>
+            <div class="line"></div>
+            <div class="step">2</div>
+            <div class="line"></div>
+            <div class="step">3</div>
+            <div class="line"></div>
+            <div class="step">4</div>
+            <div class="line"></div>
+            <div class="step">5</div>
+        </div>
+        <h3>Basic Information</h3>
+        <form>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>First Name</label>
+                    <input type="text" placeholder="Enter First Name">
+                </div>
+                <div class="form-group">
+                    <label>Last Name</label>
+                    <input type="text" placeholder="Enter Last Name">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Enter Your Email">
+                </div>
+                <div class="form-group">
+                    <label>Contact Name</label>
+                    <input type="text" placeholder="Enter Contact Name">
+                </div>
+                <div class="form-group">
+                    <label>CNIC</label>
+                    <input type="text" placeholder="Enter CNIC">
+                </div>
+                <div class="form-group">
+                    <label>Employee ID</label>
+                    <input type="text" placeholder="Enter Employee ID">
+                </div>
+            </div>
+            <div class="form-group full-width">
+                <label>Address</label>
+                <input type="text" placeholder="Enter Address">
+            </div>
+            <div class="upload-section">
+                <label>Employee Photo</label>
+                <div class="upload">
+                    <object data="new icons/upload.svg" type="image/svg+xml" width="24" height="24"></object>
+                    <input type="file" >
+                </div>
+
+            </div>
+            <div class="btn-container">
+                <button type="button" onclick="window.location.href='4index.html'">Next Step</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
